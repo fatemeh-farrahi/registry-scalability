@@ -1,0 +1,33 @@
+:root {
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+  color: #192e3d;
+  background: #f3f6f7;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.shell { max-width: 700px; margin: 0 auto; padding: 54px 20px; }
+header h1 { font-size: clamp(29px, 5vw, 42px); line-height: 1.1; letter-spacing: -1.5px; margin: 0 0 10px; }
+header p { margin: 0 0 25px; color: #647683; line-height: 1.5; }
+.panel { border: 1px solid #d7e2e6; border-radius: 13px; padding: 22px; background: #fff; box-shadow: 0 6px 24px #153d4810; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; padding-bottom: 20px; border-bottom: 1px solid #e3eaed; }
+button { font: inherit; font-weight: 600; padding: 10px 14px; border: 1px solid #cbd8dd; border-radius: 8px; background: #fff; color: #243c4a; cursor: pointer; }
+button:focus-visible { outline: 3px solid #55bdb1; outline-offset: 2px; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+.primary-button { background: #08786e; border-color: #08786e; color: #fff; }
+.primary-button:hover { background: #066159; }
+.secondary-button:hover:not(:disabled), .remove-button:hover { background: #f1f7f7; border-color: #08786e; }
+.list-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 20px 0 12px; }
+h2 { margin: 0; font-size: 18px; }
+.count { font-size: 13px; color: #0a6c63; font-weight: 650; white-space: nowrap; }
+.plugin-list ul { list-style: none; margin: 0; padding: 0; }
+.plugin-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; border-top: 1px solid #e4eaed; }
+.plugin-info { min-width: 0; overflow-wrap: anywhere; }
+.plugin-info small { display: block; color: #647683; margin-top: 3px; font-size: 12px; }
+.remove-button { font-size: 13px; padding: 8px 11px; }
+.empty { color: #647683; font-size: 14px; margin: 16px 0 0; }
+@media (max-width: 420px) {
+  .shell { padding: 28px 12px; }
+  .panel { padding: 15px; }
+  .controls button { flex: 1; }
+}
